@@ -46,7 +46,7 @@ C'est le principe le plus exigeant et le plus gratifiant. Dans une maison minima
 
 ### Le salon
 
-Moins de meubles, de meilleure qualite. Un canape bien fait dans un tissu naturel (lin, velours de coton, laine). Une ou deux tables d'appoint plutot qu'une table basse qui domine le sol. Maximum trois objets par surface. Plusieurs sources de lumiere douce a不同的高度. Une ou deux oeuvres d'art par mur, jamais un mur de galerie.
+Moins de meubles, de meilleure qualite. Un canape bien fait dans un tissu naturel (lin, velours de coton, laine). Une ou deux tables d'appoint plutot qu'une table basse qui domine le sol. Maximum trois objets par surface. Plusieurs sources de lumiere douce à différentes hauteurs. Une ou deux oeuvres d'art par mur, jamais un mur de galerie.
 
 ### La chambre
 
