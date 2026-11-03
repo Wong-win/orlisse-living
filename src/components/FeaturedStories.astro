@@ -1,4 +1,6 @@
 ---
+import imageMap from "../content/image-map.json";
+
 interface Story {
   title: string;
   category: string;
@@ -7,6 +9,13 @@ interface Story {
   image: string;
   href: string;
 }
+
+const storyImage = (story: Story) => {
+  if (story.image) return story.image;
+  const slug = story.href.split("/").filter(Boolean).pop() ?? "";
+  const entry = (imageMap as any)[slug];
+  return entry?.[1] || entry?.[0] || `https://picsum.photos/seed/${slug}/640/427`;
+};
 
 const stories: Story[] = [
   {
@@ -68,7 +77,7 @@ const stories: Story[] = [
         <a href={story.href} class="story-image-link">
           <div class="story-image">
             <img
-              src={story.image || `https://picsum.photos/seed/${story.href.replace(/\//g, "-")}/640/427`}
+              src={storyImage(story)}
               alt={story.title}
               loading="lazy"
               width="640"
