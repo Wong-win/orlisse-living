@@ -7,7 +7,8 @@
     "start": "astro dev",
     "build": "astro build",
     "postbuild": "git add -A && git commit -m \"Build: $(date '+%Y-%m-%d %H:%M')\" || true && git push || true && bash deploy.sh || true",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "prebuild": "SITE_LANG=fr node scripts/check-slug-lang.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.4",
