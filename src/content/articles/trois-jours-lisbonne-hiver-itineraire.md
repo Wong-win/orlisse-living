@@ -59,6 +59,20 @@ Un conseil qui vaut pour toute la ville : réservez le dîner la veille, même e
 
 **Le budget.** Un week-end de trois jours coûte nettement moins cher en hiver : les hébergements baissent de 30 à 40 %, et les restaurants pratiquent des prix plus doux. C'est la meilleure saison pour s'offrir un bel hôtel plutôt qu'une chambre de fortune.
 
+## Où dormir, quartier par quartier
+
+Le choix du quartier compte plus que le choix de l'hôtel. Lisbonne est petite, mais les collines changent complètement l'expérience d'un séjour.
+
+**Baixa et Chiado** sont les quartiers les plus centraux et les plus pratiques. On peut tout faire à pied, les transports sont à proximité, et les hôtels vont du boutique à l'appartement de location. Le revers est le bruit et les prix, plus élevés qu'ailleurs, même en hiver.
+
+**Alfama** est le quartier le plus atmosphérique, avec ses ruelles, ses façades carrelées et ses points de vue. C'est aussi le plus escarpé : prévoyez de bonnes chaussures et acceptez de monter. Les appartements y sont souvent anciens, avec une isolation sonore perfectible.
+
+**Príncipe Real** est le choix des voyageurs qui veulent un quartier vivant sans être touristique. Les jardins, les concept-stores et les restaurants y sont excellents, et le centre est accessible en quinze minutes à pied. C'est notre recommandation pour un premier séjour.
+
+**Belém** convient à ceux qui privilégient le calme et les musées, mais il est excentré : compter vingt minutes de tramway pour rejoindre le centre. À réserver pour un séjour plus long ou un voyage centré sur la culture.
+
+Un conseil pratique : en hiver, vérifiez que le logement dispose d'un vrai chauffage. Beaucoup d'appartements lisboètes sont équipés d'une climatisation réversible, suffisante, mais certains n'ont que des radiateurs d'appoint. La fraîcheur humide de décembre rend ce détail plus important qu'il n'y paraît.
+
 ## Ce qu'on ne fera pas
 
 Il y a des choses que l'on peut raisonnablement laisser de côté lors d'un premier séjour hivernal. Le quartier de l'Alfama de nuit, très animé en été, est surtout fréquenté par les groupes en janvier. Le fado touristique de la Baixa est cher et souvent médiocre ; préférez une maison de fado à Alfama ou à Mouraria, plus petite et plus authentique.
